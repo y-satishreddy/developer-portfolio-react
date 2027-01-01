@@ -1,6 +1,9 @@
-# Satish Reddy — React Developer Portfolio
+﻿# Satish Reddy â€” React Developer Portfolio
 
 Personal multi-page developer portfolio built with **React 19**, **Vite 7**, **Tailwind CSS v4**, **Framer Motion**, and **Swiper**.
+
+
+**Live Demo:** https://y-satishreddy.github.io/developer-portfolio-react/
 
 ## Screenshots
 
@@ -10,13 +13,13 @@ Personal multi-page developer portfolio built with **React 19**, **Vite 7**, **T
 
 ## Routes & Pages
 
-- `/` — Home (`Home.jsx`)
-- `/about-me` — About Me (`AboutMe.jsx`)
-- `/experience` — Experience (`Experience.jsx`)
-- `/projects` — Projects (`Projects.jsx`)
-- `/skills` — Skills (`Skills.jsx`)
-- `/services` — Services (`Services.jsx`)
-- `/contact` — Contact (`Contact.jsx`)
+- `/` â€” Home (`Home.jsx`)
+- `/about-me` â€” About Me (`AboutMe.jsx`)
+- `/experience` â€” Experience (`Experience.jsx`)
+- `/projects` â€” Projects (`Projects.jsx`)
+- `/skills` â€” Skills (`Skills.jsx`)
+- `/services` â€” Services (`Services.jsx`)
+- `/contact` â€” Contact (`Contact.jsx`)
 
 ## Tech Stack
 
@@ -25,8 +28,8 @@ Personal multi-page developer portfolio built with **React 19**, **Vite 7**, **T
 
 ## Project Structure & Versions
 
-- Root (`main`) — Finalized latest version from `Github/Portfolio-React` (`2026-01-01`)
-- `versions/Portfolio/` — Archived earlier version (`2025-03-09`)
+- Root (`main`) â€” Finalized latest version from `Github/Portfolio-React` (`2026-01-01`)
+- `versions/Portfolio/` â€” Archived earlier version (`2025-03-09`)
 
 ## Local Setup
 
